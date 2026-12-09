@@ -1,0 +1,47 @@
+====================================================
+RELATÓRIO OFICIAL: DESAFIO TEMA 08 (20 QUESTÕES)
+Data: 09/12/2026, 16:29:11
+Acertos: 18 | Erros: 2 | Em branco: 0
+Aproveitamento: 90% • Pontuação: 3200 pts
+----------------------------------------------------
+Q01: [ACERTO] — 1. Múltipla Escolha
+      Resposta dada: Iniciação, Planejamento, Execução, Monitoramento e Controle, Encerramento.
+Q02: [ACERTO] — 2. V/F
+      Resposta dada: Verdadeiro
+Q03: [ACERTO] — 3. Múltiplas Respostas
+      Resposta dada: Escopo do projeto (o que está dentro e fora) | Objetivos SMART (específicos, mensuráveis, alcançáveis, relevantes, temporais) | Entregáveis, restriçõe
+Q04: [ACERTO] — 4. Resposta Digitada
+      Resposta dada: smart
+Q05: [ACERTO] — 5. Resposta Numérica
+      Resposta dada: 4
+Q06: [ACERTO] — 6. Associação
+      Resposta dada: Todos os 4 pares corretos
+Q07: [ERRO] — 7. Múltipla Escolha
+      Resposta dada: Priorizar, Orçar, Executar e Reportar.
+Q08: [ACERTO] — 8. Classificação
+      Resposta dada: "Fases sequenciais, cada uma termina ante" → Waterfall ✓ | "Entregas curtas e iterativas com feedbac" → Agile ✓ | "Adequado a escopo fixo e requisitos
+Q09: [ERRO] — 9. Ordenação
+      Resposta dada: 1. Planejamento — escopo, cronograma, orçamento detalhados → 2. Iniciação — ideia concebida e viabilidade avaliada → 3. Execução — trabalho real do pr
+Q10: [ACERTO] — 10. Hotspot
+      Resposta dada: Kanban
+Q11: [ACERTO] — 11. Caça ao Erro
+      Resposta dada: Linha 3: "Risco é sinônimo de problema: só existe depois que acontece,..."
+Q12: [ACERTO] — 12. Múltipla Escolha
+      Resposta dada: Expandir escopo para incluir novas funcionalidades ainda não previstas.
+Q13: [ACERTO] — 13. Resposta Numérica
+      Resposta dada: 4
+Q14: [ACERTO] — 14. Completar Lacuna
+      Resposta dada: desvios
+Q15: [ACERTO] — 15. V/F
+      Resposta dada: Verdadeiro
+Q16: [ACERTO] — 16. Múltipla Escolha
+      Resposta dada: Para orientar projetos futuros e promover melhoria contínua da organização.
+Q17: [ACERTO] — 17. Associação
+      Resposta dada: Todos os 4 pares corretos
+Q18: [ACERTO] — 18. Classificação
+      Resposta dada: "Landing page responsiva com formulário d" → Dentro do Escopo ✓ | "Página de obrigado após envio do formulá" → Dentro do Escopo ✓ | "Checkout de pagam
+Q19: [ACERTO] — 19. Caça ao Erro
+      Resposta dada: Linha 3: "Uma vez aprovado, o plano não pode mais ser alterado — qualq..."
+Q20: [ACERTO] — 20. Múltipla Escolha
+      Resposta dada: Entregar resultados de forma consistente, dentro do prazo e do orçamento, mantendo o alinhamento com os objetivos organizacionais.
+====================================================
